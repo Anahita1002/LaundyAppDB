@@ -1,5 +1,4 @@
-LaundryBackend/node_modules
+node_modules
 .DS_Store
 .env
-LaundryBackend/package-lock.json
-node_modules
+package-lock.json
